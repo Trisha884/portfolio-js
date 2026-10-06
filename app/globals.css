@@ -1,26 +1,139 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+.home {
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+  font-size: 40px;
+  text-align: center;
+  margin: 20px;
+}
+
+.profile-card {
+  width: 400px;
+  margin: 50px auto 30px;
+  padding: 30px;
+  background-color: lightblue;
+  border: 2px solid darkblue;
+  border-radius: 10px;
+}
+
+.profile-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.profile-card h2 {
+  font-size: 28px;
+  margin: 15px 0 10px;
+}
+
+.profile-card p {
+  font-size: 18px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.buttons a {
+  display: inline-block;
+  width: 120px;
+  padding: 20px;
+  margin: 10px;
+  background-color: darkblue;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.about {
+  width: 70%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.about h1 {
+  text-align: center;
+  color: darkblue;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.contact {
+  width: 60%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.contact h1 {
+  text-align: center;
+  color: darkblue;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.contact-box {
+  background-color: lightblue;
+  border: 2px solid darkblue;
+  padding: 15px;
+  margin: 15px auto;
+  border-radius: 8px;
+}
+
+.contact-box p {
+  margin: 0;
+  font-size: 17px;
+}
+
+.contact-box a {
+  color: darkblue;
+  text-decoration: none;
+}
+.skills {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.skills h1 {
+  text-align: center;
+  color: darkblue;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.skill-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.skill-box {
+  width: 350px;
+  background-color: lightblue;
+  border: 2px solid darkblue;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.skill-box h2 {
+  color: darkblue;
+}
+
+.skill-box p {
+  font-size: 17px;
 }
